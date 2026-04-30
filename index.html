@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MachadoPy | Backend Expert</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-accent: #2de494;
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --text-main: #f8fafc;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            border-bottom: 1px solid rgba(45, 228, 148, 0.1);
+        }
+        .accent-glow {
+            box-shadow: 0 0 20px rgba(45, 228, 148, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="flex justify-between items-center px-10 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-bold flex items-center gap-2">
+            <span class="text-[#2de494]"><i class="fas fa-code"></i></span> MachadoPy
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
+            <a href="#" class="hover:text-white transition">Home</a>
+            <a href="#" class="hover:text-white transition">Features</a>
+            <a href="#" class="hover:text-white transition">Services</a>
+            <a href="#" class="hover:text-white transition">Blog</a>
+        </div>
+        <button class="border border-[#2de494] text-[#2de494] px-4 py-2 rounded text-xs uppercase tracking-widest font-bold hover:bg-[#2de494] hover:text-[#0f172a] transition">
+            Request Consultation
+        </button>
+    </nav>
+
+    <header class="hero-gradient py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+                ROBUST & SCALABLE BACKEND ARCHITECTURES: <br>
+                LEVERAGING <span class="text-[#2de494]">DJANGO & LINUX</span> INFRASTRUCTURE FOR ENTERPRISE-GRADE APPLICATIONS.
+            </h1>
+            <p class="text-slate-400 text-lg mb-10">High-performance Django applications and robust infrastructure.</p>
+            <button class="bg-[#2de494] text-[#0f172a] px-8 py-4 rounded font-bold uppercase text-sm accent-glow hover:scale-105 transition-transform">
+                Request Consultation
+            </button>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 bg-white text-[#0f172a]">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-2 uppercase tracking-tighter">Core Competencies</h2>
+            <p class="text-slate-500 mb-12">Expert-level Django applications and robust infrastructure.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <div class="border p-8 rounded-lg">
+                    <h3 class="font-bold mb-4 uppercase">Powerful Django Apps</h3>
+                    <div class="bg-slate-100 h-24 rounded flex items-center justify-center text-3xl font-bold opacity-70">django</div>
+                </div>
+                <div class="border p-8 rounded-lg">
+                    <h3 class="font-bold mb-4 uppercase">Secure Linux Servers & DevOps</h3>
+                    <div class="flex gap-4 items-center justify-center h-24 bg-slate-100 rounded opacity-70">
+                        <i class="fab fa-linux text-4xl"></i>
+                        <i class="fab fa-docker text-4xl"></i>
+                    </div>
+                </div>
+                <div class="border p-8 rounded-lg">
+                    <h3 class="font-bold mb-4 uppercase">Data-Driven Systems</h3>
+                    <div class="bg-slate-100 h-24 rounded flex items-center justify-center gap-4 text-3xl opacity-70">
+                        <i class="fas fa-database text-blue-800"></i>
+                        <span class="text-sm">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-slate-50 text-slate-800">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center text-xl font-bold mb-16 uppercase tracking-widest text-slate-500">Featured Enterprise Case Studies</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-[#2de494]">
+                    <div class="bg-slate-200 h-40 rounded mb-6 flex items-center justify-center italic text-slate-400">[Dashboard Preview]</div>
+                    <h3 class="text-xl font-bold mb-2">Fleet Fuel Management System</h3>
+                    <p class="text-sm text-slate-600 mb-4"><strong>Problem:</strong> Fleet fuel tracking for large scale logistics.</p>
+                    <div class="flex gap-3 mt-4 text-slate-400">
+                        <i class="fab fa-python"></i>
+                        <i class="fab fa-linux"></i>
+                        <i class="fab fa-docker"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-[#2de494]">
+                    <div class="bg-slate-200 h-40 rounded mb-6 flex items-center justify-center italic text-slate-400">[Architecture Map]</div>
+                    <h3 class="text-xl font-bold mb-2">Complex Developer Network</h3>
+                    <p class="text-sm text-slate-600 mb-4"><strong>Solution:</strong> High-concurrency system with microservices architecture.</p>
+                    <div class="flex gap-3 mt-4 text-slate-400">
+                        <i class="fab fa-python"></i>
+                        <i class="fab fa-linux"></i>
+                        <i class="fab fa-docker"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 px-6 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-2xl font-bold mb-6">About & Contact</h2>
+                <p class="text-slate-400 leading-relaxed mb-6">
+                    Professional analysis and administration specialized in Python/Django ecosystems. Focus on high availability and secure server environments.
+                </p>
+                <div class="flex gap-4 text-xl text-[#2de494]">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <form class="space-y-4 text-sm">
+                <input type="text" placeholder="Name" class="w-full bg-[#1e293b] border border-slate-700 p-3 rounded focus:outline-none focus:border-[#2de494]">
+                <input type="email" placeholder="Email" class="w-full bg-[#1e293b] border border-slate-700 p-3 rounded focus:outline-none focus:border-[#2de494]">
+                <textarea placeholder="Message" rows="4" class="w-full bg-[#1e293b] border border-slate-700 p-3 rounded focus:outline-none focus:border-[#2de494]"></textarea>
+                <button class="w-full bg-[#2de494] text-[#0f172a] font-bold py-3 rounded uppercase tracking-widest hover:bg-emerald-400 transition">Contact</button>
+            </form>
+        </div>
+    </footer>
+
+</body>
+</html>
